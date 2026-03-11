@@ -1,0 +1,22 @@
+Person A: Hey.
+Person B: Hi.
+Person A: How are you?
+Person B: I’m fine. You?
+Person A: Also fine.
+Person B: That’s good.
+Person A: Yeah.
+Person B: What did you do today?
+Person A: Not much. You?
+Person B: Same.
+Person A: Cool.
+Person B: Yeah.
+Person A: So… how’s the weather?
+Person B: It’s okay. A bit cloudy.
+Person A: Oh.
+Person B: Yeah.
+Person A: Nice.
+Person B: Yep.
+Person A: Alright then.
+Person B: Okay.
+Person A: Bye.
+Person B: Bye.
